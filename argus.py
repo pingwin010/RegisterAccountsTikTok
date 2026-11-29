@@ -11,6 +11,7 @@ from signer.lib.Sm3      import SM3
 from signer.lib.Simon    import simon_enc
 from signer.lib.protobuf import ProtoBuf
 
+ # https://t.me/pingwin010
 
 class Argus:
     def encrypt_enc_pb(data, l):
