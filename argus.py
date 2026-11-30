@@ -6,7 +6,6 @@ from hashlib             import md5
 from urllib.parse        import parse_qs
 from Crypto.Cipher.AES   import new, MODE_CBC, block_size
 from Crypto.Util.Padding import pad
-
 from signer.lib.Sm3      import SM3
 from signer.lib.Simon    import simon_enc
 from signer.lib.protobuf import ProtoBuf
