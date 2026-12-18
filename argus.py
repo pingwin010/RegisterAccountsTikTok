@@ -12,6 +12,7 @@ from signer.lib.protobuf import ProtoBuf
 
  # https://t.me/pingwin010
 
+
 class Argus:
     def encrypt_enc_pb(data, l):
         data      = list(data)
