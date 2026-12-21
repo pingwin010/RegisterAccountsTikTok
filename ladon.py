@@ -4,6 +4,7 @@ import hashlib
 import ctypes
 from os import urandom
 
+
 def md5bytes(data: bytes) -> str:
     m = hashlib.md5()
     m.update(data)
